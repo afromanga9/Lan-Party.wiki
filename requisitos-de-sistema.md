@@ -1,1 +1,5 @@
-requisitos de sistema:
+- O sistema deve fazer a distinção de pessoas da universidade e de pessoas externas
+- Caso sejam externas deve permitir métodos de pagamento
+- Os resultados podem ser visualizados por participantes e manipulados por administradores e organizadores
+- O sistema deve permitir a funcionalidade espetador que visa apenas visualizar de resultados e não a participação de torneios
+- O sistema deve permitir após a finalização de um evento a sua respetiva remoção ou verificação de que ja foi ultrapassado
