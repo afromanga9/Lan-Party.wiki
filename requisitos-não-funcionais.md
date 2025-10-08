@@ -1,1 +1,7 @@
-requisitos não funcionais:
+- Linguagem usada no sistema
+- Método de desenvolvimento do sistema
+- Desempenho do Sistema
+- Capacidade de Armazenamento
+- Políticas e procedimentos da Universidade
+- Requisitos de Implementação
+- Capacidade no número de inscritos
