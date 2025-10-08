@@ -3,3 +3,5 @@
 - Os resultados podem ser visualizados por participantes e manipulados por administradores e organizadores
 - O sistema deve permitir a funcionalidade espetador que visa apenas visualizar de resultados e não a participação de torneios
 - O sistema deve permitir após a finalização de um evento a sua respetiva remoção ou verificação de que ja foi ultrapassado
+- O sistema deve permitir o login e logout de contas de utilizadores
+- O sistema deve permitir que contas sejam apagadas
