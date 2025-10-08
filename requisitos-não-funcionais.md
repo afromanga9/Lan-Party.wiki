@@ -5,3 +5,6 @@
 - Políticas e procedimentos da Universidade
 - Requisitos de Implementação
 - Capacidade no número de inscritos
+- O sistema esta aberto 24h por dia
+- Os utilizadores devem ser capazes autenticar o seu cartão universitário
+- Regras de privacidade
