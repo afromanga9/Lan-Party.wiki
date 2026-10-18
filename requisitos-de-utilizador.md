@@ -1,4 +1,0 @@
-- O sistema deve possibilitar a criação de contas por parte de utilizadores
-- O sistema deve fornecer/consultar os resultados do torneio
-- O sistema deve mencionar em quais torneios a pessoa está inscrita
-- O sistema deve indicar ao utilizador quanto deve pagar (no caso de ser externo) e passar-lhe um recibo do pagamento.
